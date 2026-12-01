@@ -17,12 +17,19 @@ Merged Single Row Mode's update of 2026-12-01 (descriptor still 1.1.0): the colo
 window lets clicks through (`alwaysTransparent`), and its new Touhou districts GUI file is copied as
 is. Game 4.6.1 is live; the BPVR core (1.2.0) has not changed since 2026-11-26.
 - [x] `version="1.0.1"` (own `chore:` commit).
-- [ ] `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed).
-- [ ] In game on 4.6.1, with UIOD (updated 2026-11-30) and the core: planet view of a capital,
-      clicks on the colony summary column, `error.log` only the known noise.
-- [ ] `scripts/store_texts.py --all` (launcher closed), `scripts/clean-mods.sh`, upload to the
+- [x] `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed).
+- [x] In game on 4.6.1, with UIOD (updated 2026-11-30) and the core: planet view of a capital,
+      clicks on the colony summary column, `error.log` only the known noise (2026-12-01, the
+      user's full playset: everything in and near the summary reacts; no line names
+      `zzzz_planet_view.gui`; the building "already exists" lines come from another mod, this
+      one ships no buildings).
+- [x] `scripts/store_texts.py --all` (launcher closed), `scripts/clean-mods.sh`, upload to the
       Workshop. Change note: "Merged the latest BPV Reborn - Zone Single Row Mode (colony summary
       no longer blocks clicks, Touhou districts support). Tested on Stellaris 4.6.1."
+      Uploaded 2026-12-01 19:18. The upload left the Workshop description at its first one
+      ("Built for Stellaris 4.5.x", the 4.6 upload had not changed it either), and the launcher's
+      form held that text afterwards: pasted by hand on the Workshop page, then checked against
+      the store API (identical).
 
 ## Update for game 4.6 (2026-11-25)
 
