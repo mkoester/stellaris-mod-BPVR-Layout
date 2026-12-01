@@ -82,9 +82,9 @@ scripts/link-mod.sh stellaris-mod-BPVR-Layout/bpvr_layout
 ## Updating from upstream
 
 When Single Row Mode updates, merge its new files onto ours three-way. The base is its previous
-version: the commit that last took it over (2026-12-01, Single Row Mode of that day; its descriptor
-still says 1.1.0) with our
-`# BPVR-Layout` lines put back to its values. Then
+version as snapshotted in the private `../stellaris-upstream/mods/bpvr-single-row-mode/` (last
+taken over 2026-12-01; its descriptor still says 1.1.0). Snapshot it there before Steam updates
+the item. Then
 `git merge-file -p <ours> <base> <new upstream>`: conflicts come only where upstream touched a
 line we changed. Afterwards `diff` against the Workshop copy must show nothing but
 `# BPVR-Layout` lines. The other three GUI files carry none of our changes: copy them over. Its `gfx/` (Touhou district
