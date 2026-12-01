@@ -1830,6 +1830,7 @@ guiTypes = {
 				background = {
 					name = "summary_side_window"
 					spriteType = "GFX_invisible"
+					alwaysTransparent = yes
 				}
 				containerWindowType = {
 					name = "planet_summary"

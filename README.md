@@ -36,7 +36,7 @@ Only the changes marked `# BPVR-Layout`, the settings file and the store texts a
 | `BPVR - City 9 Slot` (3575491852) | `@BPV_CITY_SLOT = 8` |
 | `BPVR - 3 City Zones` (3575502878) | `@BPV_CITY_ZONES = 3`, and its `common/inline_scripts/districts/BPV_district_slots.txt` (government + 3 zone lines; overrides the core's, so this mod loads after the core) |
 | `BPVR - 4 Zone Slots` (3575511840) | `@BPV_ZONE_SLOT = 4`, and its `common/defines/zz_bpv_zone_slots_override.txt` (`DEFAULT_MAX_PLANET_BUILDINGS_PER_ZONE = 4`) |
-| `BPV Reborn - Zone Single Row Mode` (3485762595) | `interface/`: its three files, changes marked `# BPVR-Layout` (only in `zzzz_planet_view.gui`) |
+| `BPV Reborn - Zone Single Row Mode` (3485762595) | `interface/`: its four files, changes marked `# BPVR-Layout` (only in `zzzz_planet_view.gui`) |
 
 All slot numbers, and the third-party-mod values the add-ons set, are in
 `common/scripted_variables/!!!bpvr_layout_settings.txt`. Changing one there also needs the file
@@ -82,11 +82,14 @@ scripts/link-mod.sh stellaris-mod-BPVR-Layout/bpvr_layout
 ## Updating from upstream
 
 When Single Row Mode updates, merge its new files onto ours three-way. The base is its previous
-version: the commit that last took it over (2026-11-25, Single Row Mode 1.1.0) with our
+version: the commit that last took it over (2026-12-01, Single Row Mode of that day; its descriptor
+still says 1.1.0) with our
 `# BPVR-Layout` lines put back to its values. Then
 `git merge-file -p <ours> <base> <new upstream>`: conflicts come only where upstream touched a
 line we changed. Afterwards `diff` against the Workshop copy must show nothing but
-`# BPVR-Layout` lines. The other two files carry none of our changes: copy them over.
+`# BPVR-Layout` lines. The other three GUI files carry none of our changes: copy them over. Its `gfx/` (Touhou district
+backgrounds and GIMP sources, which no `.gfx` file of its own references, since 2026-12-01) is not
+taken.
 
 Until 1.1.0 we carried UIOD 4.5's pop job info block (`pop_factions` plus `wanted_factions`) because
 Single Row Mode's predated 4.5. 1.1.0 has UIOD 4.6's, identical line for line, so it is upstream's

@@ -11,6 +11,19 @@ store screenshot `planet-view.png`, cropped from the user's own F12 shot `2026_1
 Permission: Sakura (author of the GUI files' original, BPV Reborn - Zone Single Row Mode),
 2026-11-11, on the core mod's Workshop page — `AGENTS.md`.
 
+## 1.0.1 (2026-12-01): Single Row Mode update
+
+Merged Single Row Mode's update of 2026-12-01 (descriptor still 1.1.0): the colony summary's side
+window lets clicks through (`alwaysTransparent`), and its new Touhou districts GUI file is copied as
+is. Game 4.6.1 is live; the BPVR core (1.2.0) has not changed since 2026-11-26.
+- [x] `version="1.0.1"` (own `chore:` commit).
+- [ ] `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed).
+- [ ] In game on 4.6.1, with UIOD (updated 2026-11-30) and the core: planet view of a capital,
+      clicks on the colony summary column, `error.log` only the known noise.
+- [ ] `scripts/store_texts.py --all` (launcher closed), `scripts/clean-mods.sh`, upload to the
+      Workshop. Change note: "Merged the latest BPV Reborn - Zone Single Row Mode (colony summary
+      no longer blocks clicks, Touhou districts support). Tested on Stellaris 4.6.1."
+
 ## Update for game 4.6 (2026-11-25)
 
 Rebased onto Single Row Mode 1.1.0, the BPVR core's 4.6 update and UIOD 4.6 (`AGENTS.md`,

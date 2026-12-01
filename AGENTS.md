@@ -20,7 +20,8 @@ Slots`, kept as a subscription (its district and zone overrides follow game patc
   and `Gui type … is missing a name` from `zzzz_bpvr_giga_gui_birch_districts_uiod.gui`
   (Sakura's file, kept byte-identical; seen 2026-11-18). Cosmetic, not a finding.
   Likewise `Inexistent sprite type "GFX_sxx_button_district_*"` from `zzzz_sxx_districts_ui.gui`
-  (the `sxx_*` districts' mod is not installed; seen 2026-11-25).
+  (the `sxx_*` districts' mod is not installed; seen 2026-11-25), and the same for `GFX_touhou_*` /
+  `GFX_spth_*` from `zzzz_touhou_planet_ui.gui` (Touhou districts, upstream since 2026-12-01).
 - Slot counts are BPVR scripted variables (`@BPV_CITY_SLOT`, `@BPV_ZONE_SLOT`,
   `@BPV_CITY_ZONES`), first definition wins; the core's help files explain them
   (`steamapps/workshop/content/281990/3576125834/help/`).
