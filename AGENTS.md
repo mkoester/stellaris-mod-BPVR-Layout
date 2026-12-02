@@ -28,6 +28,18 @@ Slots`, kept as a subscription (its district and zone overrides follow game patc
   `@BPV_CITY_ZONES`), first definition wins; the core's help files explain them
   (`steamapps/workshop/content/281990/3576125834/help/`).
 
+## Core update of 2026-12-02 (descriptor still 1.2.0): 1.0.2, comments only; in-game check open
+
+- `@BPV_CITY_SLOT` no longer sizes the government zone alone: the core sizes the arkship zones
+  and the habitat hydroponics / research zones `@[BPV_CITY_SLOT * 3 / 6]`, the resort zones and
+  `zone_cosmogenesis_default` `@[BPV_CITY_SLOT * 1 / 6]`, `zone_machine_replication`
+  `@[BPV_ZONE_SLOT * 1 / 3]` (vanilla 1 for the last three). Changing a slot number moves those
+  zones too. With our 8 / 4: 4 per arkship and habitat zone, 8/6 and 4/3 for the others; how
+  the game rounds that is the open check (`PUBLISHING.md`, 1.0.2).
+- Its new `00_agreement_term_values_game.txt` and `06_arkship_levels_game.txt` redefine vanilla's
+  keys under another file name (vanilla's lack `_game`), like its zones and districts: duplicate
+  keys, but not buildings, the kind that has not crashed.
+
 ## Game 4.6 (2026-11-25): rebased onto the 4.6 upstreams; checked in game and uploaded 2026-11-26
 
 **The BPVR core's update of 2026-11-25 crashed 4.6.0 while loading, at random (reported on its
