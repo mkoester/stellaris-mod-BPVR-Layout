@@ -11,6 +11,23 @@ store screenshot `planet-view.png`, cropped from the user's own F12 shot `2026_1
 Permission: Sakura (author of the GUI files' original, BPV Reborn - Zone Single Row Mode),
 2026-11-11, on the core mod's Workshop page — `AGENTS.md`.
 
+## 1.0.2 (2026-12-02): BPVR core update
+
+The BPVR core's update of 2026-12-02 (descriptor still 1.2.0) scales the arkship, habitat
+hydroponics / research, resort and `zone_cosmogenesis_default` zones from `@BPV_CITY_SLOT`
+(`zone_machine_replication` from `@BPV_ZONE_SLOT`). With our 8 and 4 that gives 4 per arkship and
+habitat zone (as before) and 8/6 or 4/3 where vanilla has 1. Only the settings file's comments
+changed.
+- [x] `version="1.0.2"` (own `chore:` commit).
+- [ ] `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed).
+- [ ] In game, with the updated core: building slots of a resort world's zones and of a machine
+      world's replication zone (1 as in vanilla, or something else?), an arkship zone and a
+      habitat hydroponics zone (4).
+- [ ] `scripts/store_texts.py --all` (launcher closed), `scripts/clean-mods.sh`, upload to the
+      Workshop. Change note: "Follows the BPVR core's update of 2026-12-02 (comments only).
+      Tested on Stellaris 4.6.1."; then diff the Workshop description against
+      `store_texts.py`'s output (the launcher keeps the old one).
+
 ## 1.0.1 (2026-12-01): Single Row Mode update
 
 Merged Single Row Mode's update of 2026-12-01 (descriptor still 1.1.0): the colony summary's side
