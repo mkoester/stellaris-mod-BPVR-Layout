@@ -28,7 +28,21 @@ Slots`, kept as a subscription (its district and zone overrides follow game patc
   `@BPV_CITY_ZONES`), first definition wins; the core's help files explain them
   (`steamapps/workshop/content/281990/3576125834/help/`).
 
-## Core update of 2026-12-02 (descriptor still 1.2.0): 1.0.2, comments only; in-game check open
+## Core update of 2026-12-03 (descriptor still 1.2.0): the scaled zones get the full count
+
+The core dropped the fractions of 2026-12-02: the arkship, habitat hydroponics / research,
+resort and `zone_cosmogenesis_default` zones get `@BPV_CITY_SLOT` itself, `zone_machine_replication`
+`@BPV_ZONE_SLOT` (`../stellaris-upstream`, `git diff --ignore-cr-at-eol` of the 2026-12-03
+snapshot). With our 8 / 4 that is **8 slots** in each of those zones (core default: 6), 4 in
+machine replication. Resort and habitat zones are city-district specialization zones, which this
+mod shows as one row of 4 (`@secondary_zone_slot_h`, `buildings_box` 205 px tall, no
+`max_slots_vertical`), and the city district has room for 3 zone rows only
+(`@main_district_scroll_x`). So 8 slots wrap into a second row that overlaps the next zone or is
+cut off — unchecked. Options if it breaks: accept it, a smaller `@BPV_CITY_SLOT` (moves the
+government zone too), or ask Sakura for a separate variable for these zones. The arkship zones sit
+in the arkship view; check them too. Machine replication's 4 fit the row.
+
+## Core update of 2026-12-02 (descriptor still 1.2.0): 1.0.2, comments only; superseded above
 
 - `@BPV_CITY_SLOT` no longer sizes the government zone alone: the core sizes the arkship zones
   and the habitat hydroponics / research zones `@[BPV_CITY_SLOT * 3 / 6]`, the resort zones and

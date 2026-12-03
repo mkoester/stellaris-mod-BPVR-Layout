@@ -13,6 +13,10 @@ Permission: Sakura (author of the GUI files' original, BPV Reborn - Zone Single 
 
 ## 1.0.2 (2026-12-02): BPVR core update
 
+The core changed again on 2026-12-03: the zones below get the full `@BPV_CITY_SLOT` /
+`@BPV_ZONE_SLOT` instead of the fractions (8 and 4 with ours). The rest of this section was
+written for 2026-12-02.
+
 The BPVR core's update of 2026-12-02 (descriptor still 1.2.0) scales the arkship, habitat
 hydroponics / research, resort and `zone_cosmogenesis_default` zones from `@BPV_CITY_SLOT`
 (`zone_machine_replication` from `@BPV_ZONE_SLOT`). With our 8 and 4 that gives 4 per arkship and
@@ -20,11 +24,12 @@ habitat zone (as before) and 8/6 or 4/3 where vanilla has 1. Only the settings f
 changed.
 - [x] `version="1.0.2"` (own `chore:` commit).
 - [ ] `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed).
-- [ ] In game, with the updated core: building slots of a resort world's zones and of a machine
-      world's replication zone (1 as in vanilla, or something else?), an arkship zone and a
-      habitat hydroponics zone (4).
+- [ ] In game, with the core of 2026-12-03 (it changed again: the zones above get the full
+      `@BPV_CITY_SLOT`, 8 with ours, `AGENTS.md`): a resort world's zones and a habitat
+      hydroponics zone (8 slots: do they wrap into a second row, and does it overlap the next
+      zone?), an arkship zone (8), a machine world's replication zone (4).
 - [ ] `scripts/store_texts.py --all` (launcher closed), `scripts/clean-mods.sh`, upload to the
-      Workshop. Change note: "Follows the BPVR core's update of 2026-12-02 (comments only).
+      Workshop. Change note: "Follows the BPVR core's updates of 2026-12-02 and 2026-12-03 (comments only).
       Tested on Stellaris 4.6.1."; then diff the Workshop description against
       `store_texts.py`'s output (the launcher keeps the old one).
 
