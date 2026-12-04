@@ -14,9 +14,15 @@ Permission: Sakura (author of the GUI files' original, BPV Reborn - Zone Single 
 ## 1.0.2 (2026-12-02): BPVR core update
 
 **2026-12-04: the core changed a third time** (`AGENTS.md`, "Core update of 2026-12-04"): every
-zone, the government zone included, now has `@BPV_ZONE_SLOT` (4 with ours). Hold the upload until
-the core's author answers. Then check in game: the government zone has 4 slots (one row) instead
-of 8; the resort, habitat and arkship zones have 4.
+zone, the government zone included, now has `@BPV_ZONE_SLOT` (4 with ours). This mod puts the
+government zone back on `@BPV_CITY_SLOT` (`common/zones/zz_bpvr_layout_zone_default.txt`,
+`AGENTS.md`).
+- [ ] In game (game restarted): a new colony's government zone has 8 slots in two rows of 4; the
+      resort, habitat and arkship zones have 4 (one row); `error.log` has no new line for
+      `zone_default` beyond the "already exists" the core's own overrides cause.
+- Change note for the upload: "The BPVR core's update of 2026-12-04 sizes the main city zone
+  with the zone slot setting; this mod gives it the city slot setting (8) again. The other zones
+  the core now sizes with the zone slot setting get 4, one row each. Tested on Stellaris 4.6.2."
 - [ ] Comment on the core's Workshop page
       (https://steamcommunity.com/sharedfiles/filedetails/?id=3576125834):
 
@@ -44,7 +50,7 @@ changed.
       hydroponics zone (8 slots: do they wrap into a second row, and does it overlap the next
       zone?), an arkship zone (8), a machine world's replication zone (4).
 - [ ] `scripts/store_texts.py --all` (launcher closed), `scripts/clean-mods.sh`, upload to the
-      Workshop. Change note: "Follows the BPVR core's updates of 2026-12-02 and 2026-12-03 (comments only).
+      Workshop. Change note: superseded by the 2026-12-04 one at the top of this section (was: "Follows the BPVR core's updates of 2026-12-02 and 2026-12-03 (comments only).
       Tested on Stellaris 4.6.1."; then diff the Workshop description against
       `store_texts.py`'s output (the launcher keeps the old one).
 

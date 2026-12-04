@@ -6,6 +6,7 @@
 # Government (main city) zone. Vanilla: 6
 # Since the core's update of 2026-12-04 the core uses it nowhere: zone_default, the arkship,
 # habitat, resort and cosmogenesis zones all get @BPV_ZONE_SLOT (asked on the core's page).
+# common/zones/zz_bpvr_layout_zone_default.txt gives zone_default this number again.
 @BPV_CITY_SLOT = 8
 
 # The other zones: city specializations, generator / mining / farming districts, habitats,

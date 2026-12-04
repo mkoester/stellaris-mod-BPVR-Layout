@@ -43,9 +43,21 @@ zone". `zone_default` is that zone (vanilla 6). It had `@BPV_CITY_SLOT` from the
   government layout. The arkship, habitat, resort and cosmogenesis zones get 4, and since they
   show as one row of 4, the 2026-12-03 overflow question below is moot.
 - It looks like a find-and-replace that went one zone too far. Asked on the core's Workshop page
-  (draft in `PUBLISHING.md`, 1.0.2). Until it is answered, nothing in this mod changes: overriding
-  `zone_default` would mean overriding the core's zone file, with every vanilla zone in it, and
-  following each core and game patch.
+  (draft in `PUBLISHING.md`, 1.0.2).
+- **Our fix (2026-12-04, the user: "properly fix it on our end"):**
+  `common/zones/zz_bpvr_layout_zone_default.txt` redefines `zone_default` alone. It is vanilla
+  4.6.2's block with `max_buildings = @BPV_CITY_SLOT`, which is all the core changes in that zone
+  too, so none of the core's text is copied.
+  - The definition in the file sorting last wins, as the core's own `_game` files rely on against
+    vanilla: `zz_` beats `00_zones_game.txt`.
+  - Extractor check (`--mod` core, then ours): `zone_default` 8, the resort zones 4.
+  - It is a duplicate key, the same class as the core's own zone redefinitions (the buildings
+    kind is the one that crashed).
+  - Remove the file once the core sizes `zone_default` by `@BPV_CITY_SLOT` again. A game patch
+    that changes `zone_default` (`keydiff.py`) means copying vanilla's block again.
+  - A colony that already had more buildings in the zone keeps them (the user's arkship).
+  - CWTools: 6 findings in that file (`included_buildings`, the nomadic cost inline script, the
+    4.6 building sets), the pre-4.6 rules on vanilla's own block. The count is 1053 since.
 - Game 4.6.2 (open beta of 2026-12-04) doubles `district_hive` / `district_nexus` housing
   (100 → 200). The core redefines both in `00_urban_districts_game.txt` with 4.6.1's 100, so
   everyone with the core loses that until it is updated. That is in the same Workshop comment.
