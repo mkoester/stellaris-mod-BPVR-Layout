@@ -4,9 +4,8 @@
 # definition wins, so these beat the core's defaults in zz_bpv_defines.txt.
 
 # Government (main city) zone. Vanilla: 6
-# Since the core's update of 2026-12-03 it also sizes other zones: the arkship zones, the
-# habitat hydroponics / research zones, the resort zones and zone_cosmogenesis_default get
-# @BPV_CITY_SLOT itself (8 here; vanilla 3, and 1 for resort and cosmogenesis).
+# Since the core's update of 2026-12-04 the core uses it nowhere: zone_default, the arkship,
+# habitat, resort and cosmogenesis zones all get @BPV_ZONE_SLOT (asked on the core's page).
 @BPV_CITY_SLOT = 8
 
 # The other zones: city specializations, generator / mining / farming districts, habitats,

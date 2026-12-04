@@ -24,11 +24,36 @@ Slots`, kept as a subscription (its district and zone overrides follow game patc
   `GFX_spth_*` from `zzzz_touhou_planet_ui.gui` (Touhou districts, upstream since 2026-12-01).
   CWTools (`scripts/cwtools_check.py`) reports a parse error at the `@[ … ]` inline maths in
   `zzzz_planet_view.gui` and the birch file: its parser's gap, the game reads them (2026-12-01).
+  Its count is 1047 since the Touhou file came in with 1.0.1 (749 in `zzzz_sxx_districts_ui.gui`,
+  296 in `zzzz_touhou_planet_ui.gui`, the two parse errors). The same on game 4.6.1 and 4.6.2
+  (2026-12-04): GUI type lookups (fonts, sounds, sprites), inline maths in `size`/`position`, the
+  Touhou mod's own loc keys. The 751 of 2026-11-27 predates the Touhou file.
 - Slot counts are BPVR scripted variables (`@BPV_CITY_SLOT`, `@BPV_ZONE_SLOT`,
   `@BPV_CITY_ZONES`), first definition wins; the core's help files explain them
   (`steamapps/workshop/content/281990/3576125834/help/`).
 
-## Core update of 2026-12-03 (descriptor still 1.2.0): the scaled zones get the full count
+## Core update of 2026-12-04 (descriptor still 1.2.0): every zone on `@BPV_ZONE_SLOT`
+
+The core no longer uses `@BPV_CITY_SLOT` anywhere (`../stellaris-upstream`, `git diff
+--ignore-cr-at-eol` of the 2026-12-04 snapshot). Every zone that had it, `zone_default` included,
+now gets `@BPV_ZONE_SLOT`. The core's help file still says `@BPV_CITY_SLOT` sizes "the main city
+zone". `zone_default` is that zone (vanilla 6). It had `@BPV_CITY_SLOT` from the first snapshot
+(2026-11-27) up to 2026-12-03.
+- With our 8 / 4, the government zone drops from 8 slots to **4**: one row of our two-row
+  government layout. The arkship, habitat, resort and cosmogenesis zones get 4, and since they
+  show as one row of 4, the 2026-12-03 overflow question below is moot.
+- It looks like a find-and-replace that went one zone too far. Asked on the core's Workshop page
+  (draft in `PUBLISHING.md`, 1.0.2). Until it is answered, nothing in this mod changes: overriding
+  `zone_default` would mean overriding the core's zone file, with every vanilla zone in it, and
+  following each core and game patch.
+- Game 4.6.2 (open beta of 2026-12-04) doubles `district_hive` / `district_nexus` housing
+  (100 → 200). The core redefines both in `00_urban_districts_game.txt` with 4.6.1's 100, so
+  everyone with the core loses that until it is updated. That is in the same Workshop comment.
+  The core's other overrides match 4.6.2: its full-file buildings are unchanged in vanilla, its
+  agreement terms are not among the two 4.6.2 changed, and vanilla's only zone change is a new
+  zone (`zone_exotic_gases_volcanic`, the default slot count).
+
+## Core update of 2026-12-03 (descriptor still 1.2.0): the scaled zones get the full count; superseded above
 
 The core dropped the fractions of 2026-12-02: the arkship, habitat hydroponics / research,
 resort and `zone_cosmogenesis_default` zones get `@BPV_CITY_SLOT` itself, `zone_machine_replication`

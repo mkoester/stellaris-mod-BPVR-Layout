@@ -13,6 +13,21 @@ Permission: Sakura (author of the GUI files' original, BPV Reborn - Zone Single 
 
 ## 1.0.2 (2026-12-02): BPVR core update
 
+**2026-12-04: the core changed a third time** (`AGENTS.md`, "Core update of 2026-12-04"): every
+zone, the government zone included, now has `@BPV_ZONE_SLOT` (4 with ours). Hold the upload until
+the core's author answers. Then check in game: the government zone has 4 slots (one row) instead
+of 8; the resort, habitat and arkship zones have 4.
+- [ ] Comment on the core's Workshop page
+      (https://steamcommunity.com/sharedfiles/filedetails/?id=3576125834):
+
+```
+Hi Sakura, thanks for the quick updates! Two things about today's update (2026-12-04):
+
+[b]1. zone_default now uses @BPV_ZONE_SLOT.[/b] In common/zones/00_zones_game.txt, zone_default (the main city zone) went from max_buildings = @BPV_CITY_SLOT to @BPV_ZONE_SLOT, and @BPV_CITY_SLOT is no longer used anywhere. The help file still says @BPV_CITY_SLOT sets the main city zone, so players who changed it no longer get their city slots. Intended, or did the replacement catch one zone too many?
+
+[b]2. Stellaris 4.6.2 (open beta, release planned for 2026-12-10)[/b] doubles the housing of district_hive and district_nexus (planet_housing_add 100 → 200). 00_urban_districts_game.txt redefines both with 100, so hive and machine worlds keep the old housing while the core is loaded.
+```
+
 The core changed again on 2026-12-03: the zones below get the full `@BPV_CITY_SLOT` /
 `@BPV_ZONE_SLOT` instead of the fractions (8 and 4 with ours). The rest of this section was
 written for 2026-12-02.
