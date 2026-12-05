@@ -58,6 +58,12 @@ delete once the core is fixed; never released (they would not upload a mod with 
   `screenshot_2026-12-05_14-12-02`/`-05`): +1400 per level (1100 base, 100 Housing I, **200**
   Housing II; core: 1300), 3 levels +4200. (Alpha Complex's "Nexus Segment" is
   `district_rw_nexus`, which 4.6.2 does not change.)
+- `error.log` of that run: `Malformed token: @city_cost` at both districts' cost. `@city_cost` is
+  defined at the top of vanilla's file, local to it, so a block copied into another file loses it
+  (the districts probably cost nothing; the build tooltips show no minerals). The file now defines
+  it (500, vanilla's). Neither the diffs nor CWTools caught it: grep a copied block for `@` and
+  copy each variable's definition with it. Otherwise only the two expected "already exists" lines.
+  The fix still owes a launch: `error.log` clean, the build tooltip shows 500 minerals.
 - Work for `main` while it lives: commit on `main`, then `git merge main` in the worktree.
 - Once the core has 200 (diff its `00_urban_districts_game.txt` in each `stellaris-upstream`
   snapshot): `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed), remove the
