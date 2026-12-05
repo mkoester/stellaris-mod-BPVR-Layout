@@ -32,7 +32,16 @@ Slots`, kept as a subscription (its district and zone overrides follow game patc
   `@BPV_CITY_ZONES`), first definition wins; the core's help files explain them
   (`steamapps/workshop/content/281990/3576125834/help/`).
 
-## Core update of 2026-12-04 (descriptor still 1.2.0): every zone on `@BPV_ZONE_SLOT`
+## Core update of 2026-12-05 (descriptor still 1.2.0): `zone_default` back on `@BPV_CITY_SLOT`
+
+One line changed (`../stellaris-upstream`, `git diff --ignore-cr-at-eol` of the 2026-12-05
+snapshot): `zone_default`'s `max_buildings` is `@BPV_CITY_SLOT` again, point 1 of our Workshop
+comment. Its block is now identical to our override's (comments and whitespace aside), so
+`common/zones/zz_bpvr_layout_zone_default.txt` is removed: the government zone gets 8 from the
+core alone. The other zones stay on `@BPV_ZONE_SLOT` (4). The hive/nexus housing (point 2) is
+unchanged: the core's districts file has not moved since 2026-12-02.
+
+## Core update of 2026-12-04 (descriptor still 1.2.0): every zone on `@BPV_ZONE_SLOT`; `zone_default` superseded above
 
 The core no longer uses `@BPV_CITY_SLOT` anywhere (`../stellaris-upstream`, `git diff
 --ignore-cr-at-eol` of the 2026-12-04 snapshot). Every zone that had it, `zone_default` included,
@@ -44,7 +53,7 @@ zone". `zone_default` is that zone (vanilla 6). It had `@BPV_CITY_SLOT` from the
   show as one row of 4, the 2026-12-03 overflow question below is moot.
 - It looks like a find-and-replace that went one zone too far. Asked on the core's Workshop page
   (draft in `PUBLISHING.md`, 1.0.2).
-- **Our fix (2026-12-04, the user: "properly fix it on our end"):**
+- **Our fix (2026-12-04, the user: "properly fix it on our end"; removed 2026-12-05, above):**
   `common/zones/zz_bpvr_layout_zone_default.txt` redefines `zone_default` alone. It is vanilla
   4.6.2's block with `max_buildings = @BPV_CITY_SLOT`, which is all the core changes in that zone
   too, so none of the core's text is copied.

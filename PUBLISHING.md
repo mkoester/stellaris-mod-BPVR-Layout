@@ -13,7 +13,18 @@ Permission: Sakura (author of the GUI files' original, BPV Reborn - Zone Single 
 
 ## 1.0.2 (2026-12-02): BPVR core update
 
-**2026-12-04: the core changed a third time** (`AGENTS.md`, "Core update of 2026-12-04"): every
+**2026-12-05: the core put `zone_default` back on `@BPV_CITY_SLOT`** (`AGENTS.md`, "Core update of
+2026-12-05"), so the override below is gone again: 1.0.2 no longer touches the zones. The other
+zones stay at 4.
+- [ ] In game (game restarted): a new colony's government zone has 8 slots in two rows of 4; the
+      resort, habitat and arkship zones have 4 (one row).
+- Change note for the upload: "Follows the BPVR core's updates of 2026-12-02 to 2026-12-05: the
+  main city zone has the city slot setting (8), the zones the core now sizes with the zone slot
+  setting get 4, one row each. Tested on Stellaris 4.6.2."
+- [ ] Comment on the core's Workshop page: point 1 below is fixed; post point 2 only (housing), and
+      thank them for the fix if point 1 was already posted.
+
+**2026-12-04: the core changed a third time; superseded above** (`AGENTS.md`, "Core update of 2026-12-04"): every
 zone, the government zone included, now has `@BPV_ZONE_SLOT` (4 with ours). This mod puts the
 government zone back on `@BPV_CITY_SLOT` (`common/zones/zz_bpvr_layout_zone_default.txt`,
 `AGENTS.md`).
