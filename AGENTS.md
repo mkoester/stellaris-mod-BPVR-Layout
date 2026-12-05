@@ -50,6 +50,13 @@ delete once the core is fixed; never released (they would not upload a mod with 
   78; the crashing kind is buildings.
 - CWTools on the branch: 1049 findings (1047 on `main`), both new ones vanilla's own
   `has_carrier_flag`, a 4.6 trigger the pre-4.6 rules lack.
+- Seen in game (2026-12-05, 4.6.2 beta, the save `roamingcybergang_387306957/2259.05.27`, `play 33`,
+  screenshots `screenshot_2026-12-05_14-07-37`/`-52`): Redoubt's `district_hive` gives +2100 housing
+  per level (1200 base, 600 hive world, 100 Housing I, **200** Housing II; the core's copy: 2000),
+  17 levels +35,700; the empire lacks `tr_prosperity_extended_hives`, the only other +100.
+  `district_nexus` not yet: country 37's Alpha Complex shows `district_rw_nexus` (a ring world's
+  "Nexus Segment", +3500 per level, which 4.6.2 does not change); its Data Corrupted (shattered
+  ring, `district_nexus` level 3) should show +1400 per level (core: 1300).
 - Work for `main` while it lives: commit on `main`, then `git merge main` in the worktree.
 - Once the core has 200 (diff its `00_urban_districts_game.txt` in each `stellaris-upstream`
   snapshot): `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed), remove the
