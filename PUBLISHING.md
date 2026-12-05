@@ -70,7 +70,8 @@ changed.
       `@BPV_CITY_SLOT`, 8 with ours, `AGENTS.md`): a resort world's zones and a habitat
       hydroponics zone (8 slots: do they wrap into a second row, and does it overlap the next
       zone?), an arkship zone (8), a machine world's replication zone (4).
-- [ ] `scripts/store_texts.py --all` (launcher closed), `scripts/clean-mods.sh`, upload to the
+- [x] Uploaded 2026-12-05 with the change note at the top of this section; Workshop public, updated
+      12:36 UTC, description as generated. Was: `scripts/store_texts.py --all` (launcher closed), `scripts/clean-mods.sh`, upload to the
       Workshop. Change note: superseded by the 2026-12-04 one at the top of this section (was: "Follows the BPVR core's updates of 2026-12-02 and 2026-12-03 (comments only).
       Tested on Stellaris 4.6.1."; then diff the Workshop description against
       `store_texts.py`'s output (the launcher keeps the old one).
