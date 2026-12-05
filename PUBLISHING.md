@@ -16,13 +16,23 @@ Permission: Sakura (author of the GUI files' original, BPV Reborn - Zone Single 
 **2026-12-05: the core put `zone_default` back on `@BPV_CITY_SLOT`** (`AGENTS.md`, "Core update of
 2026-12-05"), so the override below is gone again: 1.0.2 no longer touches the zones. The other
 zones stay at 4.
-- [ ] In game (game restarted): a new colony's government zone has 8 slots in two rows of 4; the
-      resort, habitat and arkship zones have 4 (one row).
+- [x] In game (2026-12-05, game 4.6.2 open beta, the user's campaign, dev copy only next to the
+      core of 2026-12-05; screenshot `screenshot_2026-12-05_13-13-20`): the capital arkship's
+      government zone has 8 slots in two rows of 4, three specialization zones of one row of 4,
+      the arkship zones 4 (2×2). `error.log`: one `zone_default` "already exists" (the core over
+      vanilla), the three expected "Variable name BPV_* is already taken", nothing naming
+      `zzzz_planet_view.gui`.
 - Change note for the upload: "Follows the BPVR core's updates of 2026-12-02 to 2026-12-05: the
   main city zone has the city slot setting (8), the zones the core now sizes with the zone slot
-  setting get 4, one row each. Tested on Stellaris 4.6.2."
-- [ ] Comment on the core's Workshop page: point 1 below is fixed; post point 2 only (housing), and
-      thank them for the fix if point 1 was already posted.
+  setting get 4, one row each. Tested on Stellaris 4.6.2 (open beta)."
+- [x] Comment on the core's Workshop page (below, 2026-12-04): posted 2026-12-04.
+- [x] Follow-up comment (point 1 fixed on 2026-12-05, point 2 still open), posted 2026-12-05:
+
+```
+Thanks for the quick fix, Sakura! zone_default is back on @BPV_CITY_SLOT, and I've removed the workaround from my layout mod.
+
+The hive/nexus housing point still stands: 00_urban_districts_game.txt still gives district_hive and district_nexus planet_housing_add = 100, while Stellaris 4.6.2 (currently in open beta, release planned for 2026-12-10) raises both to 200. Once 4.6.2 is out, hive and machine worlds will keep the old housing for everyone with the core loaded.
+```
 
 **2026-12-04: the core changed a third time; superseded above** (`AGENTS.md`, "Core update of 2026-12-04"): every
 zone, the government zone included, now has `@BPV_ZONE_SLOT` (4 with ours). This mod puts the
@@ -55,7 +65,7 @@ hydroponics / research, resort and `zone_cosmogenesis_default` zones from `@BPV_
 habitat zone (as before) and 8/6 or 4/3 where vanilla has 1. Only the settings file's comments
 changed.
 - [x] `version="1.0.2"` (own `chore:` commit).
-- [ ] `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed).
+- [x] `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed; it shows 1.0.2).
 - [ ] In game, with the core of 2026-12-03 (it changed again: the zones above get the full
       `@BPV_CITY_SLOT`, 8 with ours, `AGENTS.md`): a resort world's zones and a habitat
       hydroponics zone (8 slots: do they wrap into a second row, and does it overlap the next

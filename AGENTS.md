@@ -40,6 +40,8 @@ comment. Its block is now identical to our override's (comments and whitespace a
 `common/zones/zz_bpvr_layout_zone_default.txt` is removed: the government zone gets 8 from the
 core alone. The other zones stay on `@BPV_ZONE_SLOT` (4). The hive/nexus housing (point 2) is
 unchanged: the core's districts file has not moved since 2026-12-02.
+Checked in game the same day (4.6.2 open beta, the user's campaign): government zone 8 in two
+rows, specialization zones 4, `error.log` clean (`PUBLISHING.md`, 1.0.2).
 
 ## Core update of 2026-12-04 (descriptor still 1.2.0): every zone on `@BPV_ZONE_SLOT`; `zone_default` superseded above
 
