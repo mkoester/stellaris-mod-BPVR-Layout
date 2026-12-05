@@ -32,6 +32,29 @@ Slots`, kept as a subscription (its district and zone overrides follow game patc
   `@BPV_CITY_ZONES`), first definition wins; the core's help files explain them
   (`steamapps/workshop/content/281990/3576125834/help/`).
 
+## Gestalt housing (2026-12-05): branch `feature/gestalt-housing`, never released
+
+Game 4.6.2 raises the housing `tech_housing_2` gives `district_hive` and `district_nexus` from
+100 to 200; the core's `00_urban_districts_game.txt` redefines both with 100 (point 2 of our
+Workshop comment, still open). The user, 2026-12-05: fix it for their own games on a branch, to
+delete once the core is fixed; never released (they would not upload a mod with it).
+- The branch (worktree `../worktrees/stellaris-mod-BPVR-Layout@feature-gestalt-housing`, linked
+  with `slink` from there) adds `common/districts/zz_bpvr_layout_gestalt_housing.txt`: vanilla
+  4.6.2's two blocks with the core's one change (`zone_slots` through `BPV_district_slots`), as
+  the `zone_default` fix did. Diffed: against the core only the 200, against vanilla only the
+  inline script line. `zz_` sorts after both, so ours wins (extraction `extractor/mods.py`
+  `overlay`, core then ours: only our file still defines either key, both at 200). Its descriptor
+  says `1.0.2-gestalt`, so the launcher tells it from the Workshop's 1.0.2.
+- No additive way: no modifier key scales one district's housing (`modifiers.log` has
+  `district_hive_*` only for max and build speed). A duplicate district key, like the core's own
+  78; the crashing kind is buildings.
+- CWTools on the branch: 1049 findings (1047 on `main`), both new ones vanilla's own
+  `has_carrier_flag`, a 4.6 trigger the pre-4.6 rules lack.
+- Work for `main` while it lives: commit on `main`, then `git merge main` in the worktree.
+- Once the core has 200 (diff its `00_urban_districts_game.txt` in each `stellaris-upstream`
+  snapshot): `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed), remove the
+  worktree, `git branch -D feature/gestalt-housing`, drop this section.
+
 ## Core update of 2026-12-05 (descriptor still 1.2.0): `zone_default` back on `@BPV_CITY_SLOT`
 
 One line changed (`../stellaris-upstream`, `git diff --ignore-cr-at-eol` of the 2026-12-05
