@@ -3,6 +3,10 @@
 # 4.6.1's 100. These are vanilla 4.6.2's blocks with the core's one change (zone_slots through
 # its BPV_district_slots inline script), so the later file wins and the housing is vanilla's.
 # Remove once the core carries 4.6.2's 200 (AGENTS.md).
+# @city_cost is local to vanilla's file: without this copy the districts' cost is a malformed
+# token in error.log (2026-12-05).
+
+@city_cost = 500
 
 district_hive = {
 	base_buildtime = 480
