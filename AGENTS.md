@@ -63,7 +63,9 @@ delete once the core is fixed; never released (they would not upload a mod with 
   (the districts probably cost nothing; the build tooltips show no minerals). The file now defines
   it (500, vanilla's). Neither the diffs nor CWTools caught it: grep a copied block for `@` and
   copy each variable's definition with it. Otherwise only the two expected "already exists" lines.
-  The fix still owes a launch: `error.log` clean, the build tooltip shows 500 minerals.
+  Launch of 2026-12-06 (4.6.2 beta, the branch with `0ebda6e`): `error.log` has no `Malformed token`
+  and only the two expected "already exists" lines for our file. Still owed: the build tooltip
+  shows 500 minerals.
 - Work for `main` while it lives: commit on `main`, then `git merge main` in the worktree.
 - Once the core has 200 (diff its `00_urban_districts_game.txt` in each `stellaris-upstream`
   snapshot): `slink stellaris-mod-BPVR-Layout/bpvr_layout` (launcher closed), remove the
