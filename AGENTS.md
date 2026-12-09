@@ -32,6 +32,20 @@ Slots`, kept as a subscription (its district and zone overrides follow game patc
   `@BPV_CITY_ZONES`), first definition wins; the core's help files explain them
   (`steamapps/workshop/content/281990/3576125834/help/`).
 
+## Single Row Mode update of 2026-12-09 (descriptor still 1.1.0): nothing to merge
+
+`../stellaris-upstream`, `git diff --ignore-cr-at-eol` of the 2026-12-09 snapshot:
+- `zzzz_sxx_districts_ui.gui` (CRLF → LF) and `zzzz_touhou_planet_ui.gui` (LF → CRLF) changed line
+  endings only; `zzzz_planet_view.gui` and the birch file did not change. Ours match upstream up
+  to the touhou file's line endings, which the game ignores. Not copied: that alone would be an
+  edit under `bpvr_layout/`, so a version bump, for nothing.
+- New: `interface/zzzz_bpvr_azur_district_backgrounds.gfx` and its two `.dds`
+  (`gfx/interface/planetview/district_backgrounds/bpvr_azur_{city,secondary}_bg.dds`), background
+  sprites `GFX_district_azur_*_bg` for a third-party mod's `azur` districts. Additive and cosmetic;
+  only players of that mod miss them, since this mod replaces Single Row Mode. Not taken (open,
+  the user's call): taking them means 1.0.3 and shipping Sakura's art next to the GUI files the
+  permission already covers. Not installed here, so untestable.
+
 ## Gestalt housing (2026-12-05): branch `feature/gestalt-housing`, never released
 
 Game 4.6.2 raises the housing `tech_housing_2` gives `district_hive` and `district_nexus` from

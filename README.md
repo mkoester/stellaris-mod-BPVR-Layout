@@ -89,7 +89,9 @@ the item. Then
 line we changed. Afterwards `diff` against the Workshop copy must show nothing but
 `# BPVR-Layout` lines. The other three GUI files carry none of our changes: copy them over. Its `gfx/` (Touhou district
 backgrounds and GIMP sources, which no `.gfx` file of its own references, since 2026-12-01) is not
-taken.
+taken. Since 2026-12-09 it also ships `interface/zzzz_bpvr_azur_district_backgrounds.gfx`, whose
+sprites point at two of its own `.dds` (district backgrounds for a third-party mod's `azur`
+districts): not taken yet either (`AGENTS.md`, "Single Row Mode update of 2026-12-09").
 
 Until 1.1.0 we carried UIOD 4.5's pop job info block (`pop_factions` plus `wanted_factions`) because
 Single Row Mode's predated 4.5. 1.1.0 has UIOD 4.6's, identical line for line, so it is upstream's
